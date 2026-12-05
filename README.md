@@ -26,8 +26,8 @@
 
 ### RECENTLY UPDATED
 
-- **[koreaciv](<https://github.com/Burntgogi/koreaciv>)** — 공공 통계로 그린 대한민국 전략 지도 — koreaciv · 신여지도 新輿地圖<br>
-  Last code push: 2026-12-03 · ⭐ 0
+- **[FLoTriS](<https://github.com/Burntgogi/FLoTriS>)** — FLoTriS — Qwen 3.8 Flash-Next Tri-Stage Loop-Shift Proxy &amp; Autonomous FLoTriS-APEX Verification Engine \(IQ3\_S · 3-Candidate · Counterexample · CEGIS\)<br>
+  Last code push: 2026-12-05 · ⭐ 0
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
