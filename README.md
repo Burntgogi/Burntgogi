@@ -27,7 +27,7 @@
 ### RECENTLY UPDATED
 
 - **[FLoTriS](<https://github.com/Burntgogi/FLoTriS>)** — FLoTriS — Qwen 3.8 Flash-Next Tri-Stage Loop-Shift Proxy &amp; Autonomous FLoTriS-APEX Verification Engine \(IQ3\_S · 3-Candidate · Counterexample · CEGIS\)<br>
-  Last code push: 2026-12-05 · ⭐ 2
+  Last code push: 2026-12-06 · ⭐ 3
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
