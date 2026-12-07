@@ -22,12 +22,12 @@
 | **[ai-slop-thresher](<https://github.com/Burntgogi/ai-slop-thresher>)** | ⭐ 51 | AI Slop 탈곡기 · 한국어 글의 AI 말투와 과잉 설명을 다듬는 Codex 스킬. |
 | **[kar-plain](<https://github.com/Burntgogi/kar-plain>)** | ⭐ 47 | A compact Codex skill for explanations in Korean or English: prose, diagrams, web pages, and videos. |
 | **[codex\_oracle](<https://github.com/Burntgogi/codex_oracle>)** | ⭐ 11 | Codex second-opinion reviews. |
-| **[qwen38-fn-ko-output](<https://github.com/Burntgogi/qwen38-fn-ko-output>)** | ⭐ 9 | Strata용 Qwen 3.8 Flash Next 한국어 출력 제약 |
+| **[qwen4-35B-lang-output](<https://github.com/Burntgogi/qwen4-35B-lang-output>)** | ⭐ 11 | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
 
 ### RECENTLY UPDATED
 
-- **[FLoTriS](<https://github.com/Burntgogi/FLoTriS>)** — FLoTriS — Qwen 3.8 Flash-Next Tri-Stage Loop-Shift Proxy &amp; Autonomous FLoTriS-APEX Verification Engine \(IQ3\_S · 3-Candidate · Counterexample · CEGIS\)<br>
-  Last code push: 2026-12-06 · ⭐ 3
+- **[qwen38-fn-ko-output](<https://github.com/Burntgogi/qwen38-fn-ko-output>)** — Strata용 Qwen 3.8 Flash Next 한국어 출력 제약<br>
+  Last code push: 2026-12-06 · ⭐ 9
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
@@ -69,6 +69,7 @@
 
 | Page | About |
 | --- | --- |
+| [qwen4-35B-lang-output](<https://burntgogi.github.io/qwen4-35B-lang-output/>) | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
 | [koreaciv](<https://burntgogi.github.io/koreaciv/>) | 공공 통계로 그린 대한민국 전략 지도 — koreaciv · 신여지도 新輿地圖 |
 
 [Browse the web & open-source showcase →](https://github.com/Burntgogi/Burntgogi/blob/main/PROJECTS.md)
