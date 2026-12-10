@@ -21,13 +21,13 @@
 | --- | ---: | --- |
 | **[ai-slop-thresher](<https://github.com/Burntgogi/ai-slop-thresher>)** | ⭐ 52 | AI Slop 탈곡기 · 한국어 글의 AI 말투와 과잉 설명을 다듬는 Codex 스킬. |
 | **[kar-plain](<https://github.com/Burntgogi/kar-plain>)** | ⭐ 47 | A compact Codex skill for explanations in Korean or English: prose, diagrams, web pages, and videos. |
-| **[qwen4-35B-lang-output](<https://github.com/Burntgogi/qwen4-35B-lang-output>)** | ⭐ 28 | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
+| **[qwen4-35B-lang-output](<https://github.com/Burntgogi/qwen4-35B-lang-output>)** | ⭐ 30 | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
 | **[codex\_oracle](<https://github.com/Burntgogi/codex_oracle>)** | ⭐ 11 | Codex second-opinion reviews. |
 
 ### RECENTLY UPDATED
 
-- **[qwen38-fn-ko-output](<https://github.com/Burntgogi/qwen38-fn-ko-output>)** — Strata용 Qwen 3.8 Flash Next 한국어 출력 제약<br>
-  Last code push: 2026-12-09 · ⭐ 9
+- **[FLoTriS](<https://github.com/Burntgogi/FLoTriS>)** — FLoTriS — Qwen 3.8 Flash-Next Tri-Stage Loop-Shift Proxy &amp; Autonomous FLoTriS-APEX Verification Engine \(IQ3\_S · 3-Candidate · Counterexample · CEGIS\)<br>
+  Last code push: 2026-12-09 · ⭐ 3
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
