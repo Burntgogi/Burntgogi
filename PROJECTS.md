@@ -41,6 +41,7 @@
 | Page | About |
 | --- | --- |
 | [qwen4-35B-lang-output](<https://burntgogi.github.io/qwen4-35B-lang-output/>) | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
+| [PeerThread](<https://github.com/Burntgogi/PeerThread>) | Local-first research paper reader that turns PDFs into a social-style timeline with source-grounded AI peers \(AGPL-3.0\) |
 | [koreaciv](<https://burntgogi.github.io/koreaciv/>) | 공공 통계로 그린 대한민국 전략 지도 — koreaciv · 신여지도 新輿地圖 |
 
 공개 원본 저장소의 About → Website에 주소를 등록하면 이 목록과 프로필에 자동으로 추가됩니다. 포크·보관 저장소는 제외합니다.
