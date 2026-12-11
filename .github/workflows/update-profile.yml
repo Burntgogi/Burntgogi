@@ -12,20 +12,25 @@ on:
       - scripts/**
       - .github/workflows/update-profile.yml
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: profile-showcase
   cancel-in-progress: false
 
 jobs:
-  update:
+  generate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      artifact-id: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: '22'
       - name: Check repository selection and rendering
@@ -34,13 +39,50 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/update-profile.mjs
+      - name: Check for generated changes
+        id: changes
+        run: |
+          changed_files=$(git diff --name-only -- README.md PROJECTS.md)
+          if [ -n "$changed_files" ]; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Upload generated profile files
+        id: upload
+        if: steps.changes.outputs.changed == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: generated-profile-${{ github.run_attempt }}
+          path: |
+            README.md
+            PROJECTS.md
+          if-no-files-found: error
+
+  publish:
+    needs: generate
+    if: needs.generate.outputs.artifact-id != '' && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Download generated profile files
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.generate.outputs.artifact-id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/generated-profile
+      - name: Check out the triggering commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.sha }}
       - name: Publish changes if needed
         run: |
-          if git diff --quiet -- README.md PROJECTS.md; then
+          cp -- "$RUNNER_TEMP/generated-profile/README.md" "$RUNNER_TEMP/generated-profile/PROJECTS.md" .
+          git add -- README.md PROJECTS.md
+          if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md PROJECTS.md
           git commit -m 'Refresh profile repository ranking and showcase'
-          git push
+          git push origin "HEAD:$GITHUB_REF"
