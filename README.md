@@ -26,8 +26,8 @@
 
 ### RECENTLY UPDATED
 
-- **[qwen38-fn-ko-output](<https://github.com/Burntgogi/qwen38-fn-ko-output>)** — Strata용 Qwen 3.8 Flash Next 한국어 출력 제약<br>
-  Last code push: 2026-12-11 · ⭐ 9
+- **[Cassini-Huygens](<https://github.com/Burntgogi/Cassini-Huygens>)** — Explore the Cassini-Huygens mission in 3D, from liftoff to the last signal on Earth. 카시니와 하위헌스의 20년을 담은 인터랙티브 우주 다큐멘터리.<br>
+  Last code push: 2026-12-12 · ⭐ 0
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
@@ -71,6 +71,7 @@
 | --- | --- |
 | [qwen4-35B-lang-output](<https://burntgogi.github.io/qwen4-35B-lang-output/>) | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
 | [PeerThread](<https://github.com/Burntgogi/PeerThread>) | Local-first research paper reader that turns PDFs into a social-style timeline with source-grounded AI peers \(AGPL-3.0\) |
+| [Cassini-Huygens](<https://burntgogi.github.io/Cassini-Huygens/>) | Explore the Cassini-Huygens mission in 3D, from liftoff to the last signal on Earth. 카시니와 하위헌스의 20년을 담은 인터랙티브 우주 다큐멘터리. |
 | [koreaciv](<https://burntgogi.github.io/koreaciv/>) | 공공 통계로 그린 대한민국 전략 지도 — koreaciv · 신여지도 新輿地圖 |
 
 [Browse the web & open-source showcase →](https://github.com/Burntgogi/Burntgogi/blob/main/PROJECTS.md)
