@@ -8,7 +8,7 @@
     "ai-2040-korean"
   ],
   "descriptions": {
-    "ai-slop-thresher": "AI Slop 탈곡기 · 한국어 글의 AI 말투와 과잉 설명을 다듬는 Codex 스킬.",
+    "ai-slop-thresher": "AI Slop Thresher: agent skill that removes stock phrasing and redundant explanation from Korean drafts.",
     "codex_oracle": "Codex second-opinion reviews.",
     "Gpt_Codex_HWP": "Safe HWPX authoring and validation.",
     "Everything_Mew": "Read-only Windows search for agents.",
@@ -97,5 +97,21 @@
       ]
     }
   ],
-  "open_source_pages": []
+  "open_source_pages": [
+    {
+      "title": "ai-slop-thresher",
+      "url": "https://github.com/Burntgogi/ai-slop-thresher",
+      "description": "Agent skill that trims stock phrasing and redundant explanation from Korean drafts."
+    },
+    {
+      "title": "kar-plain",
+      "url": "https://github.com/Burntgogi/kar-plain",
+      "description": "Compact Codex and Claude Code skill for Korean/English prose, diagram, web, and video explainers."
+    },
+    {
+      "title": "Gpt_Codex_HWP",
+      "url": "https://github.com/Burntgogi/Gpt_Codex_HWP",
+      "description": "Safe HWPX authoring, inspection, and validation plugin for Codex."
+    }
+  ]
 }

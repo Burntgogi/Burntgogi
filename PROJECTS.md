@@ -40,6 +40,9 @@
 
 | Page | About |
 | --- | --- |
+| [ai-slop-thresher](<https://github.com/Burntgogi/ai-slop-thresher>) | Agent skill that trims stock phrasing and redundant explanation from Korean drafts. |
+| [kar-plain](<https://github.com/Burntgogi/kar-plain>) | Compact Codex and Claude Code skill for Korean/English prose, diagram, web, and video explainers. |
+| [Gpt\_Codex\_HWP](<https://github.com/Burntgogi/Gpt_Codex_HWP>) | Safe HWPX authoring, inspection, and validation plugin for Codex. |
 | [qwen4-35B-lang-output](<https://burntgogi.github.io/qwen4-35B-lang-output/>) | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
 | [PeerThread](<https://github.com/Burntgogi/PeerThread>) | Local-first research paper reader that turns PDFs into a social-style timeline with source-grounded AI peers \(AGPL-3.0\) |
 | [Cassini-Huygens](<https://burntgogi.github.io/Cassini-Huygens/>) | Explore the Cassini-Huygens mission in 3D, from liftoff to the last signal on Earth. 카시니와 하위헌스의 20년을 담은 인터랙티브 우주 다큐멘터리. |
