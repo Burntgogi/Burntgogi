@@ -21,7 +21,7 @@
 | --- | ---: | --- |
 | **[ai-slop-thresher](<https://github.com/Burntgogi/ai-slop-thresher>)** | ⭐ 54 | AI Slop 탈곡기 · 한국어 글의 AI 말투와 과잉 설명을 다듬는 Codex 스킬. |
 | **[kar-plain](<https://github.com/Burntgogi/kar-plain>)** | ⭐ 48 | A compact Codex skill for explanations in Korean or English: prose, diagrams, web pages, and videos. |
-| **[qwen4-35B-lang-output](<https://github.com/Burntgogi/qwen4-35B-lang-output>)** | ⭐ 36 | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
+| **[qwen4-35B-lang-output](<https://github.com/Burntgogi/qwen4-35B-lang-output>)** | ⭐ 37 | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
 | **[codex\_oracle](<https://github.com/Burntgogi/codex_oracle>)** | ⭐ 11 | Codex second-opinion reviews. |
 
 ### RECENTLY UPDATED
