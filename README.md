@@ -19,15 +19,15 @@
 
 | Repository | Stars | About |
 | --- | ---: | --- |
-| **[ai-slop-thresher](<https://github.com/Burntgogi/ai-slop-thresher>)** | ⭐ 54 | AI Slop 탈곡기 · 한국어 글의 AI 말투와 과잉 설명을 다듬는 Codex 스킬. |
+| **[ai-slop-thresher](<https://github.com/Burntgogi/ai-slop-thresher>)** | ⭐ 55 | AI Slop 탈곡기 · 한국어 글의 AI 말투와 과잉 설명을 다듬는 Codex 스킬. |
 | **[kar-plain](<https://github.com/Burntgogi/kar-plain>)** | ⭐ 48 | A compact Codex skill for explanations in Korean or English: prose, diagrams, web pages, and videos. |
-| **[qwen4-35B-lang-output](<https://github.com/Burntgogi/qwen4-35B-lang-output>)** | ⭐ 39 | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
-| **[codex\_oracle](<https://github.com/Burntgogi/codex_oracle>)** | ⭐ 11 | Codex second-opinion reviews. |
+| **[qwen4-35B-lang-output](<https://github.com/Burntgogi/qwen4-35B-lang-output>)** | ⭐ 41 | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
+| **[codex\_oracle](<https://github.com/Burntgogi/codex_oracle>)** | ⭐ 12 | Codex second-opinion reviews. |
 
 ### RECENTLY UPDATED
 
-- **[llm-lang-output](<https://github.com/Burntgogi/llm-lang-output>)** — Multi-engine zero-cross-script-leak output policy \(UCD 17.0 byte DFA, Margin-Aware MTHR, CH\_TOOL, Script Lattice\) for llama.cpp, vLLM V1, SGLang, and Strata<br>
-  Last code push: 2026-12-15 · ⭐ 0
+- **[Gpt\_Codex\_HWP](<https://github.com/Burntgogi/Gpt_Codex_HWP>)** — Safe HWPX authoring and validation.<br>
+  Last code push: 2026-12-20 · ⭐ 7
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
@@ -70,7 +70,7 @@
 | Page | About |
 | --- | --- |
 | [qwen4-35B-lang-output](<https://burntgogi.github.io/qwen4-35B-lang-output/>) | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
-| [PeerThread](<https://github.com/Burntgogi/PeerThread>) | Local-first research paper reader that turns PDFs into a social-style timeline with source-grounded AI peers \(AGPL-3.0\) |
+| [PeerThread](<https://github.com/Burntgogi/PeerThread>) | Local-first research paper reader that turns PDFs into a social-style timeline with source-grounded AI peers \(Serio NonCommercial 1.1\) |
 | [Cassini-Huygens](<https://burntgogi.github.io/Cassini-Huygens/>) | Explore the Cassini-Huygens mission in 3D, from liftoff to the last signal on Earth. 카시니와 하위헌스의 20년을 담은 인터랙티브 우주 다큐멘터리. |
 | [koreaciv](<https://burntgogi.github.io/koreaciv/>) | 공공 통계로 그린 대한민국 전략 지도 — koreaciv · 신여지도 新輿地圖 |
 
