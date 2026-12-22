@@ -27,7 +27,7 @@
 ### RECENTLY UPDATED
 
 - **[VFXI2VCraft](<https://github.com/Burntgogi/VFXI2VCraft>)** — Host-neutral Three.js WebGL 2 skill VFX runtime and real-GPU verification workflow<br>
-  Last code push: 2026-12-21 · ⭐ 0
+  Last code push: 2026-12-21 · ⭐ 1
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
