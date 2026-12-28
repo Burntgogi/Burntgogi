@@ -26,8 +26,8 @@
 
 ### RECENTLY UPDATED
 
-- **[VFXI2VCraft](<https://github.com/Burntgogi/VFXI2VCraft>)** — Host-neutral Three.js WebGL 2 skill VFX runtime and real-GPU verification workflow<br>
-  Last code push: 2026-12-21 · ⭐ 2
+- **[PeerThread](<https://github.com/Burntgogi/PeerThread>)** — Local-first research paper reader that turns PDFs into a social-style timeline with source-grounded AI peers \(Serio NonCommercial 1.1\)<br>
+  Last code push: 2026-12-28 · ⭐ 2
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
