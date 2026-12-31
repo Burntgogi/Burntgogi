@@ -27,7 +27,7 @@
 ### RECENTLY UPDATED
 
 - **[Gpt\_Codex\_HWP](<https://github.com/Burntgogi/Gpt_Codex_HWP>)** — Safe HWPX authoring and validation.<br>
-  Last code push: 2026-12-29 · ⭐ 7
+  Last code push: 2026-12-31 · ⭐ 7
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
