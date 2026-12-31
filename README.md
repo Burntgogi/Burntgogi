@@ -19,15 +19,15 @@
 
 | Repository | Stars | About |
 | --- | ---: | --- |
-| **[ai-slop-thresher](<https://github.com/Burntgogi/ai-slop-thresher>)** | ⭐ 56 | AI Slop 탈곡기 · 한국어 글의 AI 말투와 과잉 설명을 다듬는 Codex 스킬. |
+| **[ai-slop-thresher](<https://github.com/Burntgogi/ai-slop-thresher>)** | ⭐ 57 | AI Slop 탈곡기 · 한국어 글의 AI 말투와 과잉 설명을 다듬는 Codex 스킬. |
 | **[kar-plain](<https://github.com/Burntgogi/kar-plain>)** | ⭐ 48 | A compact Codex skill for explanations in Korean or English: prose, diagrams, web pages, and videos. |
 | **[qwen4-35B-lang-output](<https://github.com/Burntgogi/qwen4-35B-lang-output>)** | ⭐ 43 | Zero-overhead UTF-8 byte-level DFA + L2 GPU bitset multilingual output policy for Qwen4-35B-A3B on Strata 0.1.75.1 |
 | **[codex\_oracle](<https://github.com/Burntgogi/codex_oracle>)** | ⭐ 12 | Codex second-opinion reviews. |
 
 ### RECENTLY UPDATED
 
-- **[Gpt\_Codex\_HWP](<https://github.com/Burntgogi/Gpt_Codex_HWP>)** — Safe HWPX authoring and validation.<br>
-  Last code push: 2026-12-31 · ⭐ 7
+- **[year-burntok-receipt](<https://github.com/Burntgogi/year-burntok-receipt>)** — Compile distributed AI coding-agent logs into private and leak-checked public annual Swiss editorial web apps and posters.<br>
+  Last code push: 2026-12-31 · ⭐ 1
 
 [View all public repositories →](https://github.com/Burntgogi?tab=repositories&sort=stargazers)
 
